@@ -1,0 +1,30 @@
+.wyr div, .wyr2 div {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    color: white;
+    font-size: 80px;
+    text-align: center;
+}
+
+.wyr2 {
+width: 500px;
+height: 500px;
+border: 1px solid red;
+display: flex;
+justify-content: space-between;
+align-items: end;
+gap: 10px;
+}
+
+
+.wyr {
+    width: 500px;
+    height: 500px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 10px;
+    }
+    
